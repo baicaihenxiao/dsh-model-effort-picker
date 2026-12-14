@@ -6,6 +6,8 @@ All notable changes to this bundle are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.9] - 2026-12-14
+
 ### Added
 
 - DeepSeek Harness `0.3.0-rc.2` is accepted beside the eight earlier versions:
@@ -174,6 +176,7 @@ All notable changes to this bundle are documented here. The format follows
   registration id, inject contract, and both seat registrations.
 
 [Unreleased]: https://github.com/baicaihenxiao/dsh-model-effort-picker/commits/main
+[1.1.9]: https://github.com/baicaihenxiao/dsh-model-effort-picker/releases/tag/v1.1.9
 [1.1.8]: https://github.com/baicaihenxiao/dsh-model-effort-picker/releases/tag/v1.1.8
 [1.1.7]: https://github.com/baicaihenxiao/dsh-model-effort-picker/releases/tag/v1.1.7
 [1.1.6]: https://github.com/baicaihenxiao/dsh-model-effort-picker/releases/tag/v1.1.6
