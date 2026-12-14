@@ -6,6 +6,17 @@ All notable changes to this bundle are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- DeepSeek Harness `0.3.0-rc.2` is accepted beside the eight earlier versions:
+  the three host peers list it. No code changed. Each seam the bundle uses was
+  compared between the `0.2.2-rc.5` and `0.3.0-rc.2` sources: the composer's
+  model and activity seats, slot priority, the model directory and its catalog
+  fields, `remote.settings` and its update event, the locale service and the
+  module loader all behave the same. `node check.mjs` passes. No browser check
+  on `0.3.0` is recorded. One limit: `0.3.0` lets a continuable subagent session
+  pick its model, and this menu still locks every subagent session.
+
 ## [1.1.8] - 2026-11-26
 
 ### Changed
