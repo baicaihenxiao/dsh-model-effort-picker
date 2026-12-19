@@ -6,6 +6,17 @@ All notable changes to this bundle are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.10] - 2026-12-20
+
+### Added
+
+- DeepSeek Harness `0.3.0-rc.4` is accepted beside the nine earlier versions:
+  the three host peers list it. No code changed: the host packages the bundle
+  uses are the same in `0.3.0-rc.2` and `0.3.0-rc.4`. The effort slider and the
+  model menu were used in a browser on `0.3.0-rc.4`, and `node check.mjs`
+  passes. The limit noted for `1.1.9` still applies: this menu locks every
+  subagent session.
+
 ## [1.1.9] - 2026-12-14
 
 ### Added

@@ -50,8 +50,8 @@ install the DSH bundle at /absolute/path/to/dsh-model-effort-picker
 To remove it again, ask the agent to remove the bundle
 `dsh-model-effort-picker`, or disable it on DSH's Plugins page.
 
-- Plugin `1.1.9` is tested with DeepSeek Harness `0.2.0-rc.2`, `0.2.1-rc.2` and
-  `0.2.1-rc.5`, and accepts `0.2.2-rc.1` to `0.2.2-rc.5` and `0.3.0-rc.2`: on those the host
+- Plugin `1.1.10` is tested with DeepSeek Harness `0.2.0-rc.2`, `0.2.1-rc.2`,
+  `0.2.1-rc.5` and `0.3.0-rc.4`, and accepts `0.2.2-rc.1` to `0.2.2-rc.5` and `0.3.0-rc.2`: on those the host
   seams it uses were compared with the host's sources and `node check.mjs`
   passes, with no browser check recorded.
   Those versions are what `peerDependencies` pins, so DSH refuses to install or
@@ -68,7 +68,7 @@ itself**. How you update depends on how you installed it:
 |---|---|
 | `github:baicaihenxiao/dsh-model-effort-picker` | `dsh plugin --profile <profile> update dsh-model-effort-picker`, or remove the bundle and install it again |
 | a local checkout | `git pull` in the checkout — the profile links the directory |
-| a tag or commit | install the revision you want: `github:baicaihenxiao/dsh-model-effort-picker#v1.1.9` |
+| a tag or commit | install the revision you want: `github:baicaihenxiao/dsh-model-effort-picker#v1.1.10` |
 
 Points worth knowing:
 
@@ -78,7 +78,7 @@ Points worth knowing:
   bundle. The `dsh plugin` CLI path only installs the package, so re-select the
   bundle afterwards if you use it.
 - Reload the Web page (or restart `dsh web`) after updating.
-- Pin a release by tag — `#v1.1.9`. A branch name works too. A commit SHA must
+- Pin a release by tag — `#v1.1.10`. A branch name works too. A commit SHA must
   be the full 40 characters: pnpm cannot resolve an abbreviated one.
 - To see what you have installed, read the version in your profile:
 
@@ -96,7 +96,7 @@ Points worth knowing:
 - A DSH version this bundle was verified against. `peerDependencies` pins the
   three host packages it uses — `@deepseek-ai/dsh-client-locale`,
   `@deepseek-ai/dsh-client-ui-conversation` and
-  `@deepseek-ai/dsh-client-ui-model-selection` — to `0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.2`, and `engines`
+  `@deepseek-ai/dsh-client-ui-model-selection` — to `0.2.0-rc.2 || 0.2.1-rc.2 || 0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.2 || 0.2.2-rc.3 || 0.2.2-rc.4 || 0.2.2-rc.5 || 0.3.0-rc.2 || 0.3.0-rc.4`, and `engines`
   matches the host's Node range (`^22.19.0 || >=24.0.0`). DSH's plugin manager
   evaluates every `@deepseek-ai/dsh*` peer range **against the DSH runtime
   version** and rejects installation or activation when one does not match, so an
