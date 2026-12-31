@@ -6,6 +6,18 @@ All notable changes to this bundle are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.11] - 2026-12-31
+
+### Added
+
+- DeepSeek Harness `0.4.0-rc.2` is accepted beside the ten earlier versions:
+  the three host peers list it. No code changed: `0.4.0` renames the
+  `remote.session` and `remote.settings` services to `remote:session` and
+  `remote:settings`, and its cordis still resolves the old names. The effort
+  slider and the model menu were used in a browser on `0.4.0-rc.2`, and
+  `node check.mjs` passes. The limit noted for `1.1.9` still applies: this menu
+  locks every subagent session.
+
 ## [1.1.10] - 2026-12-20
 
 ### Added
